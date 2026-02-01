@@ -1,0 +1,12 @@
+{
+    "require": {
+        "elasticsearch/elasticsearch": "^9.2",
+        "rubix/ml": "^2.5",
+        "setasign/fpdf": "^1.8"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
